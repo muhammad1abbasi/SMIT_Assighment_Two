@@ -1,0 +1,211 @@
+body{
+    margin: 0px;
+    padding: 0px;
+    font-family: "Google Sans", sans-serif;
+}
+
+#body-container{
+    width: 100%;
+    min-height: 100vh;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: rgb(221, 221, 221);
+}
+
+#login-bar{
+    height: 370px;
+    width: 850px;
+    background-color: white;
+    border-radius: 30px;
+    display: flex;
+    justify-content: center;
+    padding: 30px;
+}
+
+#Links{
+    display: flex;
+    justify-content: center;
+    gap: 550px;
+    text-align: center;
+    width: 700px;
+}
+
+#link{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    align-items: center;
+    font-size: 10px;
+}
+
+#input{
+    margin-top: 15px;
+    border: none;
+    outline: none;
+}
+
+#select{
+    border: none;
+    outline: none;
+    background-color: rgb(221, 221, 221);
+}
+
+/* Portion-One */
+
+#portion-1{
+    width: 50%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+#image-div{
+    width: 100%;
+    height: 15%;
+}
+
+#text-div{
+    margin-top: 25px;
+}
+
+/* Portion-Two */
+
+#input-div{
+    height: 13%;
+    padding: 2px;
+    font-size: 7px;
+    display: flex;
+    flex-direction: column;
+}
+
+#input-email{
+    height: 40px;
+    width: 300px;
+    padding: 15px;
+    font-size: medium;
+}
+
+#portion-2{
+    width: 50%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    align-items: end;
+    gap: 50px;
+}
+
+#texts-div{
+    font-size: 7px;
+    width: 340px;
+}
+
+#button-div{
+    display: flex;
+    gap: 20px;
+}
+
+#btn1{
+    height: 40px;
+    width: 130px;
+    border-radius: 50px;
+    border: none;
+    color: blue;
+}
+
+#btn2{
+    height: 40px;
+    width: 80px;
+    border-radius: 50px;
+    border: none;
+    color: white;
+    background-color: blue;
+}
+
+#h1-div{
+    margin-right: 250px;
+}
+
+
+/* Tablet Responsive */
+
+
+@media screen and (max-width: 900px){
+
+    #login-bar{
+        width: 90%;
+        height: auto;
+        flex-direction: column;
+    }
+
+    #portion-1,
+    #portion-2{
+        width: 100%;
+        height: auto;
+    }
+
+    #portion-2{
+        align-items: flex-start;
+        justify-content: flex-start;
+        margin-top: 30px;
+    }
+
+    #input-email{
+        width: 95%;
+    }
+
+    #texts-div{
+        width: 95%;
+    }
+
+    #Links{
+        width: 90%;
+        gap: 150px;
+    }
+
+    #h1-div{
+        margin-right: 0px;
+    }
+}
+
+
+/* Mobile Responsive */
+
+
+@media screen and (max-width: 600px){
+
+    #login-bar{
+        width: 90%;
+        padding: 20px;
+        border-radius: 20px;
+    }
+
+    #Links{
+        flex-direction: column;
+        gap: 10px;
+        width: 100%;
+    }
+
+    #input-email{
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    #texts-div{
+        width: 100%;
+    }
+
+    #button-div{
+        justify-content: center;
+    }
+
+    #text-div h1{
+        font-size: 30px;
+    }
+
+    #text-div p{
+        font-size: 14px;
+    }
+}
